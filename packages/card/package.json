@@ -1,0 +1,36 @@
+{
+  "name": "@virtuoid/cards",
+  "version": "2.0.0",
+  "description": "Fun With JavaScript: Card class",
+  "main": "src/Card/Card.js",
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TheVirtuoid/virtuoid-public-repo.git",
+    "directory": "packages/card"
+  },
+  "keywords": [
+    "javascript",
+    "virtuoid",
+    "card"
+  ],
+  "author": "TheVirtuoid <thevirtuoid@gmail.com>",
+  "license": "MIT",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/TheVirtuoid/virtuoid-public-repo/issues"
+  },
+  "exports": {
+    ".": "./src/Card/Card.js"
+  },
+  "publishConfig": { "access": "public" },
+  "homepage": "https://github.com/TheVirtuoid/virtuoid-public-repo/tree/main/packages/card#readme"
+}
